@@ -4,4 +4,6 @@
 $name = "Saad";
 echo "My name is $name";
 
+var_dump($name);
+
 ?>
