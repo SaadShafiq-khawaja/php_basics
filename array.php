@@ -52,3 +52,40 @@ foreach ($employees as $employee) {
         echo $employee["salary"] . "<br>";
     }
 }
+
+$employees = [
+    101 => [
+        "name" => "Saad",
+        "role" => "Project Manager",
+        "salary" => 120000,
+        "department" => "Management",
+        "skills" => ["Project Management", "SEO", "Communication"]
+    ],
+
+    102 => [
+        "name" => "Ali",
+        "role" => "Developer",
+        "salary" => 95000,
+        "department" => "Development",
+        "skills" => ["PHP", "Laravel", "MySQL"]
+    ],
+
+    103 => [
+        "name" => "Ahmed",
+        "role" => "SEO Specialist",
+        "salary" => 85000,
+        "department" => "Marketing",
+        "skills" => ["SEO", "Backlinks", "Content"]
+    ]
+];
+
+foreach ($employees as $id => $employee) {
+
+    if (in_array("Laravel", $employee["skills"])) {
+
+        echo "Employee ID: " . $id . "<br>";
+        echo "Name: " . $employee["name"] . "<br>";
+        echo "Skill: Laravel <br>";
+
+    }
+}
